@@ -4,6 +4,7 @@ I started this project because i felt like 2.5in fpv drone frames were hard to f
 
 Here are the specifications I chose for this drone build.
 
+* Freestyle drone for flying in my backyard
 * 2.5in Propellers
 * Wide X frame
 * Compatibility with nano 14x14 camera
