@@ -6,7 +6,7 @@ Here are the specifications I chose for this drone build.
 
 * 2.5in Propellers
 * Wide X frame
-* Compatibility with Kayoumini camera mount
+* Compatibility with nano 14x14 camera
 * 2s-3s battery over frame 
 * Deck length to accommodate 71mm long battery
 * Sub 100g AUW or lighter
@@ -22,6 +22,6 @@ Here is the list of part I plan to use for this build:
 | 4 | Camera | HDZero Nano V3 | 1 |
 | 5 | VTX | HDZero Whoop V2 | 1 |
 | 6 | Battery | BETA FPV LAVA II 2S Battery 580mAh | 1 |
-| 7 | Standoff | M2X12X4 | 4 |
-| 8 | Top bolt | M2 flat head 4mm | 4 |
+| 7 | Standoff | M2X18X3.5 | 4 |
+| 8 | Top bolt | M2 flat head 6mm | 4 |
 | 9 | Bottom bolt | M2 round head 6mm | 4 |
